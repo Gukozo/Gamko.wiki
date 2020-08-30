@@ -9,7 +9,12 @@ Aplicativo criado por :
 Estudo python desde que entrei no curso, aprendi C e C++ durante o curso e recentemente estou estudando linguagem de programação Web, como HTML, CSS e JAVASCRIPT. E o mais importante: Ganhei 6 partidas no Fall Guys
 
 ### _Giancarlo Gamberi Ponte_
-> 
+>19 anos
+>4 semestre de ciencia da computacao na universidade presbiteriana mackenzie
+>Linguagens conhecidas: C,C++,python,javascript,java,assembly,arduino
+>14 anos de experiencia em sci-fis
+>expecialista em halo e star wars
+>resolvedor de puzzles profissional
 
 ### _Patrick Parizotti Nabhan_
 > Sou estudante do curso de Ciência da Computação no Mackenzie, estou no quarto semestre, e cada vez mais quero aprender sobre linguagens de programação, como Python e C++, vistas em aula.
