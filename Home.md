@@ -10,10 +10,10 @@ Estudo python desde que entrei no curso, aprendi C e C++ durante o curso e recen
 
 ### _Giancarlo Gamberi Ponte_
 >19 anos | 
->4 semestre de ciencia da computacao na universidade presbiteriana mackenzie | 
+>4 semestre de ciência da computação na Universidade Presbiteriana Mackenzie | 
 >Linguagens conhecidas: C,C++,python,javascript,java,assembly,arduino | 
 >14 anos de experiencia em sci-fis | 
->expecialista em halo e star wars | 
+>especialista em Halo e Star Wars | 
 >resolvedor de puzzles profissional | 
 
 ### _Patrick Parizotti Nabhan_
