@@ -5,8 +5,7 @@ Welcome to the _Gamko_ wiki!
 Aplicativo criado por :
 
 ###  _Gustavo Kozonoe Maricato Rodrigues_
-19 anos |
-> Sou estudante de 4º semestre do curso de Ciência da computação na Universidade Presbiteriana Mackenzie.
+> 19 anos | Sou estudante de 4º semestre do curso de Ciência da computação na Universidade Presbiteriana Mackenzie.
 Estudo python desde que entrei no curso, aprendi C e C++ durante o curso e recentemente estou estudando linguagem de programação Web, como HTML, CSS e JAVASCRIPT. E o mais importante: Ganhei 9 partidas no Fall Guys
 
 ### _Giancarlo Gamberi Ponte_
