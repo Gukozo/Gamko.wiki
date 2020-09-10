@@ -16,3 +16,8 @@
 * Caso um de seus produtos não esteja registrado, o mesmo irá definir uma tag ao seu produto;
 * Ao achar um comprador, necessitará discutir os termos da negociação e da entrega com seu cliente;
 * Será encarregado da função de entrega ao destinatário;
+
+# Aplicativo
+* Atualizará o banco de dados quando estiver com novas informações
+* Notificará os usuários de possíveis novas atualizações de pedidos/negociações
+
