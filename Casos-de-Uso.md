@@ -1,6 +1,8 @@
-
+# Diagrama de casos de uso
 
 ![](https://raw.githubusercontent.com/Gukozo/Gamko/master/Casos%20de%20Uso.png)
+
+# Dicionário de dados
 
 Ação |	Atores |	Descrição
 -----|---------|-----------------
