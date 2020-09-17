@@ -6,7 +6,8 @@ Ação |	Atores |	Descrição
 -----|---------|-----------------
 Anuncia Produtos |	Vendedor	|"Anuncia um produto, com informações bases como preço, local do produto, condição. Para identificação do produto será usada um banco de dados de Tags, essas tags pré salvas contarão com todas as informações do produto, evitando inconsistências ou falta de informações sobre o produto"
 Aceita Propostas|	Vendedor|	"Caso haja uma proposta sobre um produto deste vendedor este poderá aceitar ou recusar a proposta feita, caso aceita prosseguirá ao pagamento"
-Recebe Pagamentos |	Vendedor |	O vendedor recebe o pagamento pelo produto vendido Acessa/Insere dados do banco de Tags	Vendedor	"Para registrar o produto será necessário acessar o banco de Tags e assimilar uma tag ao produto, mas para o caso de um  produto novo ou especial, poderá também criar uma tag para esse produto"
+Recebe Pagamentos |	Vendedor |	O vendedor recebe o pagamento pelo produto vendido 
+Acessa/Insere dados do banco de Tags|	Vendedor|	"Para registrar o produto será necessário acessar o banco de Tags e assimilar uma tag ao produto, mas para o caso de um  produto novo ou especial, poderá também criar uma tag para esse produto"
 Procura Produtos |	Comprador |	"O comprador poderá acessar os produtos á venda pelo aplicativo"
 Acessa dados do banco de Tags|	Comprador|	"Caso o comprador já saiba qual produto queira, pode procurar especificamente por sua Tag para ver suas informações"
 Faz propostas pelos produtos|	Comprador|	"Caso o comprador se interesse pelo produto, ele então poderá fazer uma oferta de preço e negociar com o vendedor"
