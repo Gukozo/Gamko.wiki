@@ -2,6 +2,11 @@
 
 ![](https://raw.githubusercontent.com/Gukozo/Gamko/master/Casos%20de%20Uso.png)
 
+# Atores participativos
+## Vendedor : Vende peças de computador novas ou usadas
+## Comprador : Compra peças de computador novas ou usadas e caso precise de ajuda, pode pedir para comunidade
+## Comunidade : Pode auxiliar os compradores mais inexperientes à conseguir peças melhores para suas máquinas, ganhando em troca benefícios na **Gamko**
+
 # Dicionário de dados
 
 Ação |	Atores |	Descrição
