@@ -8,7 +8,7 @@
 
 ### Casos de Compra de produto – Visão do comprador
 
-![](https://raw.githubusercontent.com/Gukozo/Gamko/master/EC001/Casos%20de%20Compra%20de%20produto%20–%20Visão%20do%20comprador.png)
+![](https://raw.githubusercontent.com/Gukozo/Gamko/master/EC001/Casos%20de%20compra%20de%20produto%20–%20Visão%20do%20comprador.png)
 
 ### FLUXO PRINCIPAL
 
