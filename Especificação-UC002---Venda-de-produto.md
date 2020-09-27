@@ -8,7 +8,7 @@
 
 <h3> Casos de Venda de produto – Visão do vendedor </h3>
 
-![](https://github.com/Gukozo/Gamko/blob/master/UC002/UC002.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/UC002/UC002.1.png?raw=true)
 
 ![](https://github.com/Gukozo/Gamko/blob/master/UC002/FP.png?raw=true)
 
