@@ -1,0 +1,1 @@
+![](https://github.com/Gukozo/Gamko/blob/master/Diagrama%20de%20Classes.png?raw=true)
