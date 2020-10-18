@@ -24,7 +24,7 @@ As funções presentes na classe "Conta" são as de cadastro(),que cria a conta 
 
 **Classe: Produto**
 
-É a classe que trata das informações do Produto, como seu id, valor, estado( se está novo ou já é usado) e sua descrição. A única função presente nesta classe é a tag(), que guarda a coletânea das informações de cada produto.
+É a classe que trata das informações do Produto, como seu id, valor, estado( se está novo ou já é usado) e sua descrição.
 
 **Classe: Vende()**
 
