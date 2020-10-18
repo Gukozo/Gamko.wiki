@@ -4,19 +4,19 @@
 **Classe: Conta**
 
 É a classe que trata do cadastro que será feito no Gamko, necessitando do nome, email, CPF, senha e endereço do indivíduo em questão.
-As funções presentes na classe "Conta" são as de cadastro(),que guarda a conta criada do respectivo usuário, interação(), que guarda as interações entre os principais agentes do nosso aplicativo e cupons(), que guarda cada cupom e seus respectivos valores.
+As funções presentes na classe "Conta" são as de cadastro(),que cria a conta do respectivo usuário, interação(), que gera as interações entre os principais agentes do nosso aplicativo e cupons(), que guarda cada cupom e seus respectivos valores.
 
 **Classe: Tag**
 
-é a classe que trata das informações básicas do produto que a mesma representa.
+é a classe que guarda todas as informacoes sobre determinada peça.
 
 **Classe: Vendedor**
 
-É a classe que trata da parte do Vendedor, contendo o a informação de seu CNPJ. As funções existentes nesta classe são anuncia(), que guarda a ação do vendedor em anunciar seu produto, e obviamente, a função vende().
+É a classe que trata da parte do Vendedor, contendo o a informação de seu CNPJ. As funções existentes nesta classe são anuncia(), a ação do vendedor de anunciar seu produto, que assimilara uma tag ao produto, a função vende(), que aceita propostas e recebe o dinheiro.
 
 **Classe: Comunidade**
 
-É a classe que trata da ajuda que será feita à pessoas que estão no papel de compradoras, e para que haja um estímulo para tal auxílio, a classe contém o cupom que será ganho pelo agente da comunidade. A única função que está presente na classe é a auxilia(), que guarda quando haverá a assistência.
+É a classe que trata da ajuda que será feita à pessoas que estão no papel de compradoras, e para que haja um estímulo para tal auxílio, a classe contém os cupoms que serão ganhos pelo agente da comunidade. A única função que está presente na classe é a auxilia(), que guarda quando haverá a assistência.
 
 **Classe: Comprador**
 
