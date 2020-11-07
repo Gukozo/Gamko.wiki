@@ -1,6 +1,6 @@
 # Diagrama de casos de uso
 
-![](https://github.com/Gukozo/Gamko/blob/master/Caso%20de%20Uso.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/Casu%20de%20usu.png?raw=true)
 
 # Atores participativos
 ## Vendedor : Vende peças de computador novas ou usadas
