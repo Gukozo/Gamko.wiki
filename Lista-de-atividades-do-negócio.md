@@ -17,7 +17,6 @@ Os principais interessados no aplicativo serão aqueles que estão mais interess
 * Registro no aplicativo como vendedor;
 * Busca em nosso Banco de Dados, através de tags de seus produtos, se os mesmos já estão cadastrados ou não, facilitando a procura por parte dos clientes, e consequentemente, seu lucro com a venda;
 * Caso um de seus produtos não esteja registrado, o mesmo irá definir uma tag ao seu produto;
-* Ao achar um comprador, necessitará discutir os termos da negociação e da entrega com seu cliente;
 * Será encarregado da função de entrega ao destinatário;
 
 ##  Aplicativo
