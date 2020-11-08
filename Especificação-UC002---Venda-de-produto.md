@@ -4,14 +4,14 @@
 
 <h3> Processo de negócio Venda de produtos </h3>
 
-![](https://github.com/Gukozo/Gamko/blob/master/UC002/Blank%20diagram.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/UC002/Blank%20diagram.png?raw=true)
 
 <h3> Casos de Venda de produto – Visão do vendedor </h3>
 
-![](https://github.com/Gukozo/Gamko/blob/master/UC002/UC002.1.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/UC002/UC002.1.png?raw=true)
 
-![](https://github.com/Gukozo/Gamko/blob/master/UC002/FP.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/UC002/FP.png?raw=true)
 
 <h3> Fluxo Alternativo </h3>
 
-![](https://github.com/Gukozo/Gamko/blob/master/UC002/FA.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/UC002/FA.png?raw=true)
