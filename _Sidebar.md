@@ -1,4 +1,4 @@
-[PatrickGado1](https://github.com/Gukozo/Gamko/wiki/)
+[Home](https://github.com/Gukozo/Gamko/wiki/)
 ***
 [KozoDeus](https://github.com/Gukozo/Gamko/wiki/)
 ***
