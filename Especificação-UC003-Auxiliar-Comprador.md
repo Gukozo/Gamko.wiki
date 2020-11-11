@@ -1,6 +1,6 @@
-# ESPECIFICAÇÃO DO CASO DE USO PARA A COMUNIDADE AUXILIAR O COMPRADOR**
+# ESPECIFICAÇÃO DO CASO DE USO PARA A COMUNIDADE AUXILIAR O COMPRADOR
 
-# Aluno: Patrick Parizotti Nabhan**
+##  Aluno: Patrick Parizotti Nabhan
 
 **Processo de Negócio - Auxiliar Comprador**
 
