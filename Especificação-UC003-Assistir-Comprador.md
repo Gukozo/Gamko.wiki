@@ -24,7 +24,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 | ------------- | ---------------- |
-| 1. Comprador solicita ajuda | 2.Solicitação de ajuda é enviada para alguém da Comunidade |
+| 1. Comprador solicita ajuda | 2. Solicitação de ajuda é enviada para alguém da Comunidade |
 | 3. Indivíduo pertencente à Comunidade responde à questão | 4. As respostas da pergunta são computadas no Fórum |
 | 5. Comprador lê as respostas que lhe foram enviadas |
 | 6. Comprador avalia as respostas de acordo com sua satisfação | 7. Avaliação é computada no aplicativo |
