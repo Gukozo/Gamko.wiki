@@ -10,20 +10,25 @@
 
 ![](https://github.com/Gukozo/Gamko/blob/master/images/UC001/Casos%20de%20compra%20de%20produto%20%E2%80%93%20Vis%C3%A3o%20do%20comprador.png?raw=true)
 
+
+
 <h3> Fluxo Principal </h3>
 
-| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| Ações do Ator  |  Ações do Sistema  |
 | ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  1.	Comprador entra no sistema com sua conta |  2.	Verifica os dados do comprador |
+|  |  3.	Notifica o vendedor  |
+|  4.	Comprador escolhe o produto |   |
+|  5.	Comprador Realiza o pagamento |  6.	Registra o pagamento no sistema |
+|   |  7.	Calcula a porcentagem da venda para o sistema |
+|   |  8.	Transfere o pagamento para o vendedor |
+|  9.	O vendedor recebe o pagamento |   |
+|  10.	O vendedor envia o produto |   |
+|  11.	O comprador recebe o produto |   |
+|  12.	O comprador avalia o produto |   |
+|   |  13.	Recebe e registra as avaliações  |
 
-![](https://github.com/Gukozo/Gamko/blob/master/images/UC001/Fluxo%20principal.png?raw=true)
+
 
 <h3> Fluxo Alternativo </h3>
 
