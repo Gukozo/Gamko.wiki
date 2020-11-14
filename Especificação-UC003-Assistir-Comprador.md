@@ -8,6 +8,7 @@
 
 **Casos de Auxiliar Comprador - Visão da Comunidade**
 
+
 ![](https://github.com/Gukozo/Gamko/blob/master/images/UC003/Tabela1.png?raw=true)
 
 ![](https://github.com/Gukozo/Gamko/blob/master/images/UC003/Tabela2.png?raw=true)
