@@ -12,6 +12,17 @@
 
 <h3> Fluxo Principal </h3>
 
+| Primeiro cabeçalho  |  Segundo cabeçalho  |
+| ------------------- | ------------------- |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+
 ![](https://github.com/Gukozo/Gamko/blob/master/images/UC001/Fluxo%20principal.png?raw=true)
 
 <h3> Fluxo Alternativo </h3>
