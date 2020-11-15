@@ -10,14 +10,14 @@
 
 |   |    |
 | ------------------- | ------------------- |
-|  Identificador |  UC002 |
+|  Identificador |  UC001 |
 |  Nome |  Compra produto |
 |  Atores |  Comprador(principal), Vendedor |
 |  Sumário |  Conceder a possibilidade de compra de produtos por um usuário do Gamko |
 |  Complexidade |  Alta |
-|  Pré-condições |  Comprador deve ter uma conta no sistema; |
+|  Pré-condições |  Comprador deve ter uma conta no sistema |
 |  Pós-condições |  Receber o produto corretamente |
-|  Pontos de inclusão |  Procurar o produto; |
+|  Pontos de inclusão |  Procurar o produto |
 |  Pontos de exclusão |  Não há  |
 
 <h3> Fluxo Principal </h3>
