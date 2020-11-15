@@ -1,0 +1,1 @@
+![](https://github.com/Gukozo/Gamko/blob/master/images/sequencia002.png?raw=true)
