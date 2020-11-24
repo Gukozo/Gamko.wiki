@@ -25,10 +25,9 @@
 | Ações do Ator  |  Ações do Sistema  |
 | ------------------- | ------------------- |
 |  1.	**Comprador** entra no sistema com sua conta |  2.	Verifica os dados do comprador |
-| 4.	**Comprador** escolhe o produto |    |
-|  5.	**Comprador** Realiza o pagamento |  3.	Notifica o vendedor |
-|   |  6.	Registra o pagamento no sistema |
-|   |  7.	Calcula a porcentagem da venda para o sistema |
+| 4.	**Comprador** escolhe o produto |  3.	Notifica o vendedor  |
+|  5.	**Comprador** Realiza o pagamento | 6.	Registra o pagamento no sistema |
+|   | 7.	Calcula a porcentagem da venda para o sistema |
 |   |  8.	Transfere o pagamento para o vendedor |
 |  9.	**vendedor** recebe o pagamento |   |
 |  10.	**vendedor** envia o produto |   |
