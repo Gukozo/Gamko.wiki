@@ -1,4 +1,4 @@
-![](https://github.com/Gukozo/Gamko/blob/master/images/Diagrama%20de%20Classe.jpeg?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/Diagrama%20de%20Classe%20V3.PNG?raw=true)
 
 # Dicionário
 **Classe: Pessoa**
