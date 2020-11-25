@@ -1,4 +1,4 @@
-![](https://github.com/Gukozo/Gamko/blob/master/images/Diagrama%20de%20Class%20V2.png?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/Diagrama%20de%20Classe.jpeg?raw=true)
 
 # Dicionário
 **Classe: Conta**
