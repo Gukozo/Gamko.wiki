@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Gukozo/Gamko/be9e62a33c4beb186924da37fa48fce467bba67d/images/Diagrama%20de%20classe%20de%20projeto.svg)
