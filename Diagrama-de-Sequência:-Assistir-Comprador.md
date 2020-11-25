@@ -3,4 +3,4 @@
 ![](https://github.com/Gukozo/Gamko/blob/master/images/sequencia003.png?raw=true)
 
 ## Diagrama de Sequência Completo
-![](https://github.com/Gukozo/Gamko/blob/master/images/SequenceDiagram1.jpg?raw=true)
+![](https://github.com/Gukozo/Gamko/blob/master/images/diagrama%20de%20sequencia%20bonito.jpg?raw=true)
