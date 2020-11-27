@@ -40,6 +40,14 @@
 
 <h3> Fluxo Alternativo </h3>
 
+**Fluxo alternativo – Passo 2 – Dados do comprador não foram comprovados**
+
+| Ações do Ator  |  Ações do Sistema  |
+| ------------------- | ------------------- |
+|   |  4. O sistema notifica o comprador que os dados não existem no sistema |
+|   |  5. Sistema pede para o comprador colocar suas informações corretamente |
+
+
 **Fluxo alternativo – Passo 4 – Vendedor não confirma a venda**
 
 | Ações do Ator  |  Ações do Sistema  |
