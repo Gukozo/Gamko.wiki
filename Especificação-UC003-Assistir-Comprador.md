@@ -24,7 +24,7 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 | ------------- | ---------------- |
-| 1. A **Comunidade** entra página de perguntas do Fórum| 2. O sistema lhe oferece diversas perguntas |
+| 1. A **Comunidade** entra página de perguntas do Fórum| 2. O sistema oferece diversas perguntas |
 | 3. A **Comunidade** escolhe uma das perguntas | 4. O sistema disponibiliza uma caixa de texto para inserção da resposta|
 | 5. A **Comunidade** responde à pergunta | 6. O sistema encaminha a resposta inserida para o autor da respectiva pergunta 
 
