@@ -31,9 +31,8 @@
 |   | 7.	Registra o pagamento no sistema |
 |   | 8.	Calcula a porcentagem da venda para o sistema |
 |   |  9.	Transfere o pagamento para o vendedor |
-|  10.	**vendedor** envia o produto |   |
-|  11.	**comprador** recebe o produto |   |
-|  12.	**comprador** avalia o produto |  13.	Recebe e registra as avaliações |
+|  10.	**comprador** recebe o produto |   |
+|  11.	**comprador** avalia o produto |  12.	Recebe e registra as avaliações |
 
 
 
