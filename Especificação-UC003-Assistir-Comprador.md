@@ -24,20 +24,14 @@
 
 | **Ações do Ator** | **Ações do Sistema** |
 | ------------- | ---------------- |
-| 1. **Comprador** solicita ajuda | 2. Solicitação de ajuda é enviada para alguém da Comunidade |
-| 3. **Comunidade** responde à questão | 4. As respostas da pergunta são computadas no Fórum |
-| 5. **Comprador** avalia as respostas de acordo com sua satisfação | 6. Avaliação é computada no aplicativo 
+| 1. A **Comunidade** entra no Fórum| 2. O sistema lhe oferece diversas perguntas |
+| 3. A **Comunidade** escolhe uma das perguntas | 4. O sistema disponibiliza uma caixa de texto para inserção da resposta|
+| 5. A **Comunidade** responde à pergunta | 6. O sistema encaminha a resposta inserida para o autor da respectiva pergunta 
 
 # Fluxo Alternativo
 
-**Fluxo Alternativo - Passo 1 - Comprador não encontra ajuda**
+**Fluxo Alternativo - Passo 3 - Comunidade não encontra uma pergunta de sua área de entendimento**
 | **Ações do Ator** | **Ações do Sistema** |
 | ----------------- | -------------------- |
-| 1. Espera até alguém da Comunidade responder sua pergunta |
+| 3. Espera até algum Comprador enviar uma pergunta em que sua ajuda seria necessária |
 
-
-**Fluxo Alternativo - Passo 6 - Ajuda não foi satisfatória**
-| **Ações do Ator** | **Ações do Sistema** |
-| ----------------- | -------------------- |
-| 6.Comprador avalia de forma negativa |
-| 7. Espera até alguém da Comunidade responder sua pergunta novamente |
