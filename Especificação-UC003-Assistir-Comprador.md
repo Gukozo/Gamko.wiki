@@ -26,7 +26,7 @@
 | ------------- | ---------------- |
 | 1. A **Comunidade** pesquisa perguntas através de uma palavra-chave no Fórum| 2. O sistema oferece diversas perguntas |
 | 3. A **Comunidade** escolhe uma das perguntas | 4. O sistema disponibiliza uma caixa de texto para inserção da resposta|
-| 5. A **Comunidade** responde à pergunta | 6. O sistema encaminha a resposta inserida para o autor da respectiva pergunta 
+| 5. A **Comunidade** responde à pergunta | 6. O sistema registra o nome e a resposta inserida, encaminhando-a para o autor da respectiva pergunta 
 
 # Fluxo Alternativo
 
