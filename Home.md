@@ -18,4 +18,4 @@ Estudo python desde que entrei no curso, aprendi C e C++ durante o curso e recen
 
 ### _Patrick Parizotti Nabhan_
 > 19 anos | Sou estudante do curso de Ciência da Computação no Mackenzie, estou no quarto semestre, e cada vez mais quero aprender sobre linguagens de programação, como Python e C++, vistas em aula.
-Quanto a conquistas pessoais, sobrevivi ao estalo de Thanos, extermineio os deuses do Monte Olimpo por vingança, ganhei mais de 50 Vitórias Royale no modo Solo de Fortnite, zerei o Minecraft sem precisar de entrar no Modo Criativo, e dei Fatality em Shao Kahn com todos os personagens disponíveis no Mortal Kombat. Mais preparado impossível.
+Quanto a conquistas pessoais, sobrevivi ao estalo de Thanos, exterminei os deuses do Monte Olimpo por vingança, ganhei mais de 50 Vitórias Royale no modo Solo de Fortnite, zerei o Minecraft sem precisar de entrar no Modo Criativo, e dei Fatality em Shao Kahn com todos os personagens disponíveis no Mortal Kombat. Mais preparado impossível.
