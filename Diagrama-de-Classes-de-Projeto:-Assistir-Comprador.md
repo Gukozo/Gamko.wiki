@@ -4,3 +4,4 @@
 ![](https://github.com/Gukozo/Gamko/blob/master/images/diagrama%20de%20sequencia%20bonitinho.jpg?raw=true)
 
 ## Diagrama de Classe de Projeto referente ao caso de uso UC003 - Assistir comprador
+![](https://github.com/Gukozo/Gamko/blob/master/images/Diagrama%20de%20Classe%20de%20projeto%20bonitinho.jpg?raw=true)
