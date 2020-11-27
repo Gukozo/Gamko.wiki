@@ -1,5 +1,5 @@
 # Página Inicial do comprador
-### Tela que o comprador verá quando entrar com o login em nosso site
+### Tela inicial do Gamko
 ![](https://github.com/Gukozo/Gamko/blob/master/images/Prot%C3%B3tipos%20UC001/Pagina%201.PNG?raw=true)
 
 ### Tela que o comprador verá quando entrar com o login em nosso site
